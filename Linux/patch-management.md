@@ -76,4 +76,3 @@ Results:
 ## Project Status
 
 Completed successfully. One phased package update remains pending.
-1~Xx							xxxXX# Linux Patch Management
